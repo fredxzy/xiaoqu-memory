@@ -1,0 +1,11 @@
+# Account-bound and local files
+.dbx/
+.env
+.env.*
+*.local.*
+*.log
+*.sqlite*
+data/
+node_modules/
+.DS_Store
+Thumbs.db
