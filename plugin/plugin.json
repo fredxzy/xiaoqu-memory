@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xiaoqu-memory",
+  "description": "点名小趣或已选择本插件时，用户问最近有哪些事没定、分别卡在哪里、还有什么待核实，先查询小趣记忆库最近的话题并逐条核对。用户提及之前、上次、那件事或补充新进展后追问原决定是否要改时，先查本人记录再回答，无需完整标题。也用于「小趣，接着聊」「小趣，记到这儿」「连接小趣记忆」及明确的更新、忘记请求。未连接时发起对话内授权。普通闲聊和一般提醒不触发。仅限虚构内容试用。",
+  "extensions": {
+    "com.doubao": {
+      "icon": "./com.doubao/assets/icon.png",
+      "displayName": {"zh":"小趣记忆"},
+      "mcpServers": {
+        "xiaoqu": {
+          "displayName": {"zh":"小趣记忆库"},
+          "displayDescription": {"zh":"在小趣自有服务器查找你确认保存的文字进度，创建保存或删除的确认请求。测试库仅保留七天。"}
+        }
+      },
+      "displayDescription": {"zh":"叫一声「小趣」，接着上次的事说新变化，查回之前的决定和理由。说「小趣，记到这儿」保存进度。首次使用可说「连接小趣记忆」。七天测试库，仅用虚构内容。"}
+    }
+  }
+}

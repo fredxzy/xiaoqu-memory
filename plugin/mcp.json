@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xiaoqu": {
+      "type": "streamable-http",
+      "url": "https://xiaoqu.funprintplanet.cn/mcp"
+    }
+  }
+}
