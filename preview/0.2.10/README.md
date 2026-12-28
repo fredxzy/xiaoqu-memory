@@ -13,7 +13,7 @@
 只使用本页指定的开发包。仓库根目录的安装说明和 downloads 中的个人版不适用于本次预览。
 
 - [下载原始 ZIP](https://raw.githubusercontent.com/fredxzy/xiaoqu-memory/main/preview/0.2.10/xiaoqu-memory-dev-0.2.10.zip)
-- 文件大小为 65516 字节。SHA-256 应当是 `ecb098dd57366217e1548465fa6d9cc188e6766d4d7b2ebc8d2ab4cb122b12f5`。
+- 文件大小为 65517 字节。SHA-256 应当是 `b8674781c93a7c95864f6eb0586a3ec0f3c726bc53c6bf6ca890c7197355707b`。
 - 在新建的空目录中操作，不使用旧附件、缓存或本机旧工程。校验压缩包后只允许下列五个普通文件。拒绝绝对路径、目录穿越、符号链接和重复文件。
 
 ```text
@@ -45,4 +45,5 @@ com.doubao/assets/icon.png
 ## 上线前服务配置
 
 朋友体验必须让独立服务进程显式设置 `XQ_RETENTION=friend`。未设置时仍按七天测试库运行。该模式不会让令牌永久有效，授权会话为有限期，短期访问令牌和刷新令牌仍受期限控制。换机找回和稳定身份绑定暂未实现。
+
 
